@@ -8,7 +8,8 @@
 /c       https://compatibility.benjaminmacleod.com/       301!
 /c/*     https://compatibility.benjaminmacleod.com/:splat 301!
 
-
+/links   https://links.benjaminmacleod.com/               301!
+/links/* https://links.benjaminmacleod.com/*              301!
 
 /ben-net https://sites.google.com/gnspes.ca/bennetlaunchpage 301
 
