@@ -1,0 +1,200 @@
+:root {
+    --bg-color: #ffffff;
+    --menu-color: #ffffffbb;
+    --txt-color: #222831;
+    
+    --accent-white: #ffffff;
+    --accent-grey: #222831;
+    --dyna-aqua: #477B7B;
+    --static-aqua: #477B7B;
+    
+    --link-element-primary: #477B7B;
+    --link-element-secondary: #2a4e4e;
+    --link-element-txt-color: #ffffff;
+    --link-element-padding: 1rem;
+    --link-element-border: 0.5em;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-color: #222831;
+        --menu-color: #222831bb;
+        --txt-color: #eeeeee;
+        
+        --accent-white: #ffffff;
+        --accent-grey: #31363f;
+        --dyna-aqua: #87c3c7;
+        --static-aqua: #477B7B;
+    }
+}
+
+body {
+    margin-left: 1em;
+    margin-right: 1em;
+    background-color: var(--bg-color);
+}
+
+header {
+    margin: auto;
+    display: block;
+    justify-content: center;
+    padding-top: 2em;
+    padding-bottom: 2em;
+}
+
+.header-img {
+    background-image: url(https://www.benjaminmacleod.com/www/images/homepage.png);
+    width: 10em;
+    height: 10em;
+    background-size: cover;
+    margin: auto;
+}
+
+h1 {
+    font-family: Figtree;
+    font-weight: 800;
+    color: var(--txt-color);
+}
+
+p {
+    font-family: 'Libre Baskerville';
+    font-weight: 400;
+    color: var(--txt-color);
+}
+.header-txt {
+    text-align: center;
+}
+
+.links {
+    gap: 1em;
+}
+
+h2 {
+    margin: 0;
+    padding-left: var(--link-element-border);
+}
+
+.link-element {
+    background-color: var(--link-element-primary);
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1em;
+    max-width: 500px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    padding-top: var(--link-element-padding);
+    padding-bottom: var(--link-element-padding);
+    padding-left: var(--link-element-padding);
+    border-radius: 0.5em;
+    border-left: solid var(--link-element-border) var(--link-element-secondary);
+    color: var(--link-element-txt-color);
+    font-family: Figtree;
+    transition: .3s ease-in-out;
+}
+
+.link-element:hover {
+    cursor: pointer;
+}
+
+.link-element-img {
+    width: 3em;
+    border-radius: 0.3em;
+}
+
+footer {
+    text-align: center;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+footer > p, footer > a {
+    margin: 0;
+    padding: 0;
+}
+.footer-txt {
+    font-size: 0.6em;
+}
+
+.footer-link {
+    color: var(--txt-color);
+    font-weight: 600;
+    transition: .3s ease-in-out;
+}
+
+.footer-link:hover {
+    color: var(--dyna-aqua);
+    font-weight: 800;
+}
+
+#button-blog {
+    --link-element-primary: #486FB0;
+    --link-element-secondary: #213c69;
+}
+
+#button-blog:hover {
+    --link-element-primary: #ddeaff;
+    --link-element-txt-color: #1f3457;
+}
+
+#button-website {
+    --link-element-primary: #649194;
+    --link-element-secondary: #244345;
+}
+
+#button-website:hover {
+    --link-element-primary: #d2eeef;
+    --link-element-txt-color: #2e5557;
+}
+
+#button-linkedin {
+    --link-element-primary: #1f518d;
+    --link-element-secondary: #0e2a4a;
+}
+
+#button-linkedin:hover {
+    --link-element-primary: #a8c7ec;
+    --link-element-txt-color: #0e2a4a;
+}
+
+#button-instagram {
+    --link-element-primary: #c50460;
+    --link-element-secondary: #630230;
+}
+
+#button-instagram:hover {
+    --link-element-primary: #febcdb;
+    --link-element-txt-color: #630230;
+}
+
+#button-youtube {
+    --link-element-primary: #d40000;
+    --link-element-secondary: #660000;
+}
+
+#button-youtube:hover {
+    --link-element-primary: #fbb4b4;
+    --link-element-txt-color: #660000;
+}
+
+@media (prefers-color-scheme: dark) {
+    #button-blog {
+        --link-element-secondary: #5a89d7;
+    }
+
+    #button-website {
+        --link-element-secondary: #75ABAE;
+    }
+
+    #button-linkedin {
+        --link-element-secondary: #2767B2;
+    }
+
+    #button-instagram {
+        --link-element-secondary: #F00273;
+    }
+
+    #button-youtube {
+        --link-element-secondary: #FF0000;
+    }
+}
