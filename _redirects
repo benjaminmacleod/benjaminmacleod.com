@@ -5,12 +5,15 @@
 
 /grade /grade/grade 200
 
-/c       https://compatibility.benjaminmacleod.com/       301!
-/c/*     https://compatibility.benjaminmacleod.com/:splat 301!
+/c              https://compatibility.benjaminmacleod.com/       301!
+/c/*            https://compatibility.benjaminmacleod.com/:splat 301!
 
-/links   https://links.benjaminmacleod.com/               301!
-/links/* https://links.benjaminmacleod.com/*              301!
+/clock          https://clock.benjaminmacleod.com/               301!
+/clock/*        https://clock.benjaminmacleod.com/*              301!
 
-/ben-net https://sites.google.com/gnspes.ca/bennetlaunchpage 301
+/dashboard      https://clock.benjaminmacleod.com/               301!
+/dashboard/*    https://clock.benjaminmacleod.com/*              301!
+
+/ben-net        https://sites.google.com/gnspes.ca/bennetlaunchpage 301
 
 /policies/genai /global/cdn/policies/genai.pdf 200

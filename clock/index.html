@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Clock | Benjamin MacLeod</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        
+        <!--Meta - Favicon-->
+        <link rel="icon" type="image/x-icon" href="https://www.benjaminmacleod.com/global/assets/favicon/favicon.ico" />
+        <link rel="icon" type="image/png" href="https://www.benjaminmacleod.com/global/assets/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="https://www.benjaminmacleod.com/global/assets/favicon/favicon.svg" />
+        <link rel="shortcut icon" href="https://www.benjaminmacleod.com/global/assets/favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="https://www.benjaminmacleod.com/global/assets/favicon/apple-touch-icon.png" />
+        <meta name="apple-mobile-web-app-title" content="BM" />
+        <link rel="manifest" href="https://www.benjaminmacleod.com/global/assets/favicon/site.webmanifest" />
+        
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+    </head>
+<body onload="startTime()">
+    <p id="clock"></p>
+    <script>
+        function currentTime() {
+          let date = new Date(); 
+          let hh = date.getHours();
+          let mm = date.getMinutes();
+          let ss = date.getSeconds();
+          let session = "";
+          
+          if(hh == 0){
+            hh = 12;
+          }
+          
+          if(hh > 12){
+            hh = hh - 12;
+            session = "˙";
+          }
+          
+          mm = (mm < 10) ? "0" + mm : mm;
+          
+          let time = session + hh + ":" + mm;
+          document.getElementById("clock").innerText = time;
+          let t = setTimeout(function(){ currentTime() }, 1000);
+		}
+		
+        currentTime();
+    </script>
+</body>
+</html>
